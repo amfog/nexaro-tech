@@ -135,7 +135,7 @@ export default function PlayerPlatformCaseStudy() {
             <IdCard className="w-7 h-7 text-cyan-400" />
             <h2 className="font-orbitron text-2xl md:text-3xl font-bold">Player profiles</h2>
           </div>
-          <p className="text-xs uppercase tracking-wider text-cyan-400/80 mb-6">Live · 72 profiles and growing</p>
+          <p className="text-xs uppercase tracking-wider text-cyan-400/80 mb-6">Live · 110 ranked profiles (24 Dec 2026)</p>
           <div className="grid lg:grid-cols-2 gap-10 items-start">
             <List items={profileFeatures} color="text-cyan-400" />
             <div className="grid grid-cols-2 gap-4">

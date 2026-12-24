@@ -66,7 +66,7 @@ const NODES = [
   { code: "NX-002.T", name: "Teams OS", desc: "Staff app for esports organisations", logo: "/teams-os.svg" },
   { code: "NX-008.MD", name: "Mandoob OS", desc: "Orders and couriers for online shops", logo: "/nexaro-crm.svg" },
   { code: "NX-002.O", name: "Vicious OS", desc: "Esports operations", logo: "/vicious-os.svg" },
-  { code: "NX-008.M", name: "Master Control", desc: "Projects, pipeline and daily routine", logo: "/nexaro-master-control.svg" },
+  { code: "NX-000.M", name: "Master Control", desc: "Projects, pipeline and daily routine", logo: "/nexaro-master-control.svg" },
   { code: "NX-001.L", name: "Nexaro Life", desc: "Personal AI operating system", logo: "/nexaro-life.svg" },
 ];
 
@@ -215,7 +215,7 @@ export default function HomePage() {
                   Player profiles, Pyramids Q Inhouses and Fantasy: built for the off-season, to grow the player base and help new teams form between cups.
                 </p>
                 <ul className="mt-5 flex flex-wrap gap-2 text-xs text-mute">
-                  {["72 player profiles", "Inhouses Season 1", "Fantasy in development"].map((t) => (
+                  {["110 ranked player profiles", "Inhouses Season 1", "Fantasy in development"].map((t) => (
                     <li key={t} className="rounded-full border border-line-2 px-3 py-1">{t}</li>
                   ))}
                 </ul>
@@ -403,6 +403,7 @@ export default function HomePage() {
               <div className="mt-9 flex justify-center">
                 <NeonButton href="/en/contact" size="lg">Book a discovery call <ArrowRight className="h-4 w-4" /></NeonButton>
               </div>
+              <p className="mt-5 text-sm text-dim">Not ready for a call? <Link href="/en/contact" className="text-ink underline underline-offset-4">Send one question</Link>. You get an answer, not a sales pitch.</p>
             </div>
           </div>
         </Reveal>

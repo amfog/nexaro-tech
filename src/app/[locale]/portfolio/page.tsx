@@ -255,7 +255,7 @@ const projects = [
   },
   {
     id: 11,
-    title: sc("NX-008.M").name,
+    title: sc("NX-000.M").name,
     category: "Product",
     tags: ["Dashboard", "Operations", "AI"],
     description: "Visual business command center for the Nexaro ecosystem.",
@@ -269,12 +269,12 @@ const projects = [
     tech: ["Next.js", "Supabase", "AI Integration"],
     liveUrl: null,
     githubUrl: null,
-    logoSrc: sc("NX-008.M").icon,
+    logoSrc: sc("NX-000.M").icon,
     screenshots: [
       "/images/nexaro-master-dashboard.webp",
       "/images/nexaro-master-alerts.webp"
     ],
-    color: sc("NX-008.M").color,
+    color: sc("NX-000.M").color,
     contactOnly: true,
   },
   {

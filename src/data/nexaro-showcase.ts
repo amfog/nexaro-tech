@@ -18,7 +18,7 @@ export const showcaseItems: ShowcaseItem[] = [
   { code: "NX-002.T", name: "Nexaro Teams OS", subtitle: "Core Operations Platform", type: "product", color: "from-slate-500 to-zinc-500", icon: "/teams-os.svg", liveUrl: "https://nexaro-teams-os-site.vercel.app/" },
   { code: "NX-006.P", name: "Nexaro IP", subtitle: "IP Management", type: "product", color: "from-blue-600 to-indigo-600", icon: "/nexaro-logo.svg", liveUrl: "https://nexaroip.vercel.app/en/dashboard" },
   { code: "NX-007.E", name: "Nexaro ERP", subtitle: "Modular Business System", type: "product", color: "from-cyan-500 to-teal-500", icon: "/nexaro-hr.svg", liveUrl: "https://nexaro-erp.vercel.app/" },
-  { code: "NX-008.M", name: "Nexaro Master Control", subtitle: "Master Control Dashboard", type: "product", color: "from-violet-500 to-purple-600", icon: "/nexaro-master-control.svg" },
+  { code: "NX-000.M", name: "Nexaro Master Control", subtitle: "Master Control Dashboard", type: "product", color: "from-violet-500 to-purple-600", icon: "/nexaro-master-control.svg" },
 
   // Websites (live-preview iframe cards, has liveUrl)
   { code: "WS-001", name: "Abdulrahman Mohamed Portfolio", subtitle: "Personal Developer Portfolio", type: "website", color: "from-blue-500 to-cyan-500", icon: "/personal-portfolio.svg", liveUrl: "https://project-8qxfy.vercel.app/" },

@@ -25,16 +25,23 @@ export function Reveal({ children, delay = 0, className, y = 18 }: { children: R
   );
 }
 
-/** Counts up to a number when it scrolls into view ("3,660" keeps its comma). */
+/** Counts up to a number when it scrolls into view ("3,660" keeps its comma).
+ *  The page itself always carries the real number, so search engines and visitors without scripts never read 0 (24 Dec 2026). */
 export function CountUp({ value, className }: { value: string; className?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: "-40px" });
   const reduce = useReducedMotion();
   const target = Number(value.replace(/[^0-9.]/g, ""));
-  const [shown, setShown] = useState(reduce || !Number.isFinite(target) ? value : "0");
+  const [shown, setShown] = useState(value);
   const mv = useMotionValue(0);
   useEffect(() => {
+    // still below the screen: start from 0 so the count is seen when it arrives
+    const el = ref.current;
+    if (!reduce && Number.isFinite(target) && el && el.getBoundingClientRect().top > window.innerHeight) setShown("0");
+  }, [reduce, target]);
+  useEffect(() => {
     if (!inView || reduce || !Number.isFinite(target)) return;
+    mv.set(0);
     const controls = animate(mv, target, {
       duration: 1.4,
       ease: [0.16, 1, 0.3, 1],

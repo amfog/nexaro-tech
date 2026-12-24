@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import NeonButton from "@/components/ui/neon-button";
 import { BrowserFrame, Reveal } from "@/components/ui/motion-bits";
+import { fromPrice } from "@/data/prices";
 
 // 12 Nov 2026 audit: the four services we sell (same as the partner deck), plus consulting.
 // Highlights are facts we can show; no figures we cannot back up.
@@ -107,6 +108,7 @@ export default function ServicesPage() {
                   ))}
                 </ul>
                 <p className="mt-7 text-sm text-mute"><span className="text-ink">In short:</span> {s.highlight}</p>
+                {fromPrice[s.title] ? <p className="mt-3 text-lg font-medium text-ink">{fromPrice[s.title]}</p> : null}
                 <Link href="/en/contact" className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-ink hover:text-brand">
                   Start a project <ArrowRight className="h-4 w-4" />
                 </Link>
