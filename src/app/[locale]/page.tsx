@@ -356,6 +356,27 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 9b. PRODUCT VIDEO (25 Dec 2026): made by the studio, sample data. It loads only when somebody presses play. */}
+      <section className="border-t border-line px-5 py-24">
+        <div className="mx-auto max-w-6xl">
+          <SectionHead eyebrow="Watch it work" title="Your list is not a plan" sub="A lesson of under two minutes on how to break a project down, shown in Nexaro Master Control with a sample project." />
+          <Reveal>
+            <video
+              controls
+              playsInline
+              preload="none"
+              poster="/videos/master-control.webp"
+              width={1280}
+              height={720}
+              aria-label="Your list is not a plan: a short lesson with Nexaro Master Control. The words are on the screen."
+              className="h-auto w-full rounded-xl border border-line-2"
+            >
+              <source src="/videos/master-control.mp4" type="video/mp4" />
+            </video>
+          </Reveal>
+        </div>
+      </section>
+
       {/* 10. WHAT CLIENTS SAY: same quotes, one client, no star icons */}
       <section className="border-t border-line px-5 py-24">
         <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-5">
