@@ -5,7 +5,7 @@ import { Target, Eye, Lightbulb } from "lucide-react";
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-[#0A0E27] text-white pt-32 pb-20 px-4">
+    <main className="min-h-screen text-white pt-32 pb-20 px-4">
       <div className="max-w-6xl mx-auto">
 
         {/* Header */}
@@ -53,15 +53,15 @@ export default function AboutPage() {
               </div>
 
               <div className="grid md:grid-cols-3 gap-6 mt-8">
-                <div className="bg-[#0d122d] p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
+                <div className="bg-panel p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
                   <h4 className="font-bold text-cyan-400 mb-2">AI-First</h4>
                   <p className="text-sm text-gray-400">Intelligent automation at the core of every system we build</p>
                 </div>
-                <div className="bg-[#0d122d] p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
+                <div className="bg-panel p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
                   <h4 className="font-bold text-purple-400 mb-2">Privacy-First</h4>
                   <p className="text-sm text-gray-400">Self-hosted options, data ownership, and security by design</p>
                 </div>
-                <div className="bg-[#0d122d] p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
+                <div className="bg-panel p-6 rounded-xl border border-[rgba(255,255,255,0.05)]">
                   <h4 className="font-bold text-emerald-400 mb-2">MENA-Native</h4>
                   <p className="text-sm text-gray-400">Built for Arabic workflows and regional business needs</p>
                 </div>

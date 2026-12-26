@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0A0E27;
+  --background: #0B0E24;
   --foreground: #FFFFFF;
 }
 
@@ -14,7 +14,7 @@ body {
 /* Custom Scrollbar */
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
-::-webkit-scrollbar-thumb { background: rgba(0, 245, 255, 0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: rgba(34, 211, 238, 0.3); border-radius: 4px; }
 
 /*
  * 14 Nov 2026: tokens for the rebuilt Home and Services pages, in the ORIGINAL colours (navy,
@@ -23,20 +23,20 @@ body {
  * makes the original design work as intended. Fonts are left as they were.
  */
 @theme {
-  --color-space: #0A0E27;
+  --color-space: #0B0E24;
   --color-space-light: #13183F;
   --color-space-dark: #050714;
-  --color-neon-cyan: #00F5FF;
-  --color-neon-purple: #B829F7;
-  --color-panel: #0d122d;
-  --color-panel-2: #111737;
+  --color-neon-cyan: #22D3EE;
+  --color-neon-purple: #B93DF0;
+  --color-panel: rgba(16, 20, 54, 0.88);   /* 26 Dec 2026: the night look, the network is just visible behind a card */
+  --color-panel-2: #161b3d;
   --color-line: rgba(255, 255, 255, 0.08);
   --color-line-2: rgba(255, 255, 255, 0.16);
   --color-ink: #FFFFFF;
-  --color-mute: #cbd2e1;
-  --color-dim: #8b93a7;
-  --color-brand: #22d3ee;
-  --color-brand-2: #a855f7;
+  --color-mute: #c6cde4;
+  --color-dim: #9aa3c7;
+  --color-brand: #5fe3f7;
+  --color-brand-2: #b93df0;
   --color-gold: #FFD700;
 
   --animate-aurora: aurora 18s ease-in-out infinite alternate;
@@ -57,8 +57,8 @@ body {
 
 .hero-grid {
   background-image:
-    linear-gradient(rgba(0, 245, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 245, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(rgba(34, 211, 238, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
   background-size: 50px 50px;
   mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 40%, transparent 100%);
 }
@@ -80,12 +80,12 @@ body {
 }
 .nx-spot::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(0, 245, 255, 0.13), rgba(184, 41, 247, 0.06) 40%, transparent 65%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(34, 211, 238, 0.13), rgba(185, 61, 240, 0.06) 40%, transparent 65%);
 }
 .nx-spot:hover::before { opacity: 1; }
 .nx-glow-under { position: relative; }
 .nx-glow-under::after {
   content: ""; position: absolute; left: 10%; right: 10%; bottom: -40px; height: 120px; z-index: -1;
-  background: radial-gradient(closest-side, rgba(0, 245, 255, 0.35), rgba(184, 41, 247, 0.2), transparent); filter: blur(30px);
+  background: radial-gradient(closest-side, rgba(34, 211, 238, 0.35), rgba(185, 61, 240, 0.2), transparent); filter: blur(30px);
 }
 @media (prefers-reduced-motion: reduce) { .nx-streak { animation: none; } }

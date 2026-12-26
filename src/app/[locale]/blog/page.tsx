@@ -10,7 +10,7 @@ import { blogPosts } from "@/data/blog-posts";
 export default function BlogPage() {
   const [first, ...rest] = blogPosts;
   return (
-    <main className="min-h-screen bg-[#0A0E27] text-white pt-32 pb-20 px-4">
+    <main className="min-h-screen text-white pt-32 pb-20 px-4">
       <div className="max-w-6xl mx-auto">
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mb-12">
@@ -27,7 +27,7 @@ export default function BlogPage() {
 
         {/* Featured */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }}>
-          <Link href={`/en/blog/${first.slug}`} className="group grid md:grid-cols-2 gap-6 bg-[#0d122d] rounded-2xl border border-[rgba(255,255,255,0.05)] hover:border-cyan-400/30 transition-colors overflow-hidden mb-8">
+          <Link href={`/en/blog/${first.slug}`} className="group grid md:grid-cols-2 gap-6 bg-panel rounded-2xl border border-[rgba(255,255,255,0.05)] hover:border-cyan-400/30 transition-colors overflow-hidden mb-8">
             <div className="overflow-hidden">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={first.cover} alt="" className="w-full h-full min-h-56 object-cover object-left-top group-hover:scale-[1.03] transition-transform duration-700" />
@@ -53,7 +53,7 @@ export default function BlogPage() {
               viewport={{ once: true }}
               transition={{ delay: (index % 3) * 0.08 }}
             >
-              <Link href={`/en/blog/${post.slug}`} className="group flex h-full flex-col bg-[#0d122d] rounded-xl border border-[rgba(255,255,255,0.05)] hover:border-cyan-400/30 transition-colors overflow-hidden">
+              <Link href={`/en/blog/${post.slug}`} className="group flex h-full flex-col bg-panel rounded-xl border border-[rgba(255,255,255,0.05)] hover:border-cyan-400/30 transition-colors overflow-hidden">
                 <div className="aspect-[16/9] overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={post.cover} alt="" loading="lazy" className="w-full h-full object-cover object-top group-hover:scale-[1.04] transition-transform duration-700" />

@@ -11,7 +11,7 @@ export default function GlassCard({ children, className, ...props }: any) {
         "relative overflow-hidden rounded-2xl p-6 transition-all duration-300",
         "bg-[rgba(255,255,255,0.02)]", 
         "border border-[rgba(255,255,255,0.05)]",
-        "hover:bg-[rgba(255,255,255,0.05)] hover:border-[rgba(0,245,255,0.2)] hover:shadow-[0_0_20px_rgba(0,245,255,0.1)]",
+        "hover:bg-[rgba(255,255,255,0.05)] hover:border-[rgba(34,211,238,0.2)] hover:shadow-[0_0_20px_rgba(34,211,238,0.1)]",
         className
       )}
       {...props}

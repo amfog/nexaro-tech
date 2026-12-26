@@ -31,7 +31,7 @@ export default function NeonButton({
     lg: "px-8 py-4 text-lg",
   };
 
-  const glowEffect = glow && variant === "primary" ? "shadow-[0_0_15px_rgba(0,245,255,0.5)] hover:shadow-[0_0_25px_rgba(0,245,255,0.7)]" : "";
+  const glowEffect = glow && variant === "primary" ? "shadow-[0_0_15px_rgba(34,211,238,0.5)] hover:shadow-[0_0_25px_rgba(34,211,238,0.7)]" : "";
 
   const Content = (
     <motion.button

@@ -29,7 +29,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const next = blogPosts[(i + 1) % blogPosts.length];
 
   return (
-    <main className="min-h-screen bg-[#0A0E27] text-white pt-32 pb-20 px-4">
+    <main className="min-h-screen text-white pt-32 pb-20 px-4">
       <article className="max-w-3xl mx-auto">
         <Link href="/en/blog" className="inline-flex items-center gap-2 text-gray-400 hover:text-cyan-400 mb-8 transition-colors">
           <ArrowLeft className="w-4 h-4" /> All articles

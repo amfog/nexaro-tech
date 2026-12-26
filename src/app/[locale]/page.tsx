@@ -125,7 +125,7 @@ function ErpSpotlight() {
 
 export default function HomePage() {
   return (
-    <main className="relative overflow-x-hidden bg-space text-ink">
+    <main className="relative overflow-x-hidden text-ink">
       {/* 14 Nov 2026 (owner: "Raycast for Nexaro Tech with our colours"): the hero art replaces the particles. */}
       <div className="relative z-10">
       {/* 1. HERO */}
@@ -373,6 +373,10 @@ export default function HomePage() {
             >
               <source src="/videos/master-control.mp4" type="video/mp4" />
             </video>
+          </Reveal>
+          <Reveal className="mt-8 flex flex-wrap items-center gap-3">
+            <NeonButton href="https://master-control-lovat.vercel.app/login.html">Open Master Control <ArrowUpRight className="h-4 w-4" /></NeonButton>
+            <NeonButton href="https://master-control-lovat.vercel.app/?demo=true" variant="secondary">Try the demo</NeonButton>
           </Reveal>
         </div>
       </section>

@@ -112,7 +112,7 @@ export function LightStreaks({ className }: { className?: string }) {
               className="nx-streak absolute block h-[64px] rounded-full mix-blend-screen"
               style={{
                 width: b.w, top: b.top, left: b.left, opacity: b.o, filter: `blur(${b.blur}px)`,
-                background: "linear-gradient(90deg, transparent, #00F5FF 25%, #8b5cf6 60%, #B829F7 75%, transparent)",
+                background: "linear-gradient(90deg, transparent, #22D3EE 25%, #8b5cf6 60%, #B93DF0 75%, transparent)",
                 animationDelay: `${b.d}s`,
               }}
             />
@@ -127,8 +127,7 @@ export function LightStreaks({ className }: { className?: string }) {
           ))}
         </div>
       </div>
-      <div className="nx-grain absolute inset-0 opacity-[0.07]" />
-      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-[#0A0E27]" />
+      <div className="nx-grain absolute inset-0 opacity-[0.07] [mask-image:linear-gradient(transparent,#000_18%,#000_55%,transparent)]" />
     </div>
   );
 }

@@ -82,7 +82,7 @@ const services = [
 
 export default function ServicesPage() {
   return (
-    <main className="bg-space px-5 pb-24 pt-20 text-ink md:pt-28">
+    <main className="px-5 pb-24 pt-20 text-ink md:pt-28">
       <div className="mx-auto max-w-6xl">
         <Reveal className="max-w-3xl">
           <p className="eyebrow mb-4">Services</p>

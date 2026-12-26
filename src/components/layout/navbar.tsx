@@ -26,7 +26,7 @@ export default function Navbar() {
         initial={{ y: -20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5 }}
-        className="mx-auto max-w-5xl rounded-2xl border border-white/10 bg-[#0A0E27]/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_10px_40px_-10px_rgba(0,0,0,0.6)] backdrop-blur-xl"
+        className="mx-auto max-w-5xl rounded-2xl border border-white/10 bg-[#0B0E24]/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_10px_40px_-10px_rgba(0,0,0,0.6)] backdrop-blur-xl"
       >
         <div className="flex h-14 items-center justify-between px-4">
           <Link href="/en" className="flex items-center gap-2 group">
@@ -52,7 +52,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <Link
               href="/en/contact"
-              className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#00F5FF] to-[#B829F7] px-4 py-2 text-sm font-semibold text-[#0A0E27] shadow-[0_0_20px_rgba(0,245,255,0.35)] transition-opacity hover:opacity-90"
+              className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#B93DF0] px-4 py-2 text-sm font-semibold text-[#0B0E24] shadow-[0_0_20px_rgba(34,211,238,0.35)] transition-opacity hover:opacity-90"
             >
               Get in touch
             </Link>
@@ -85,7 +85,7 @@ export default function Navbar() {
                 <Link
                   href="/en/contact"
                   onClick={() => setIsOpen(false)}
-                  className="mt-2 block rounded-xl bg-gradient-to-r from-[#00F5FF] to-[#B829F7] py-3 text-center font-semibold text-[#0A0E27]"
+                  className="mt-2 block rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#B93DF0] py-3 text-center font-semibold text-[#0B0E24]"
                 >
                   Get in touch
                 </Link>

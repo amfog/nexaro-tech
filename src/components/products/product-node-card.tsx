@@ -13,7 +13,7 @@ interface ProductNodeCardProps {
 export default function ProductNodeCard({ code, name, desc, logo, accent, visual, className }: ProductNodeCardProps) {
   return (
     <div
-      className={`bg-[#0d122d] rounded-xl p-4 text-center transition-colors group flex flex-col items-center justify-center ${className ?? ""}`}
+      className={`bg-panel rounded-xl p-4 text-center transition-colors group flex flex-col items-center justify-center ${className ?? ""}`}
       style={{ border: `1px solid ${accent ? accent + "33" : "rgba(255,255,255,0.05)"}` }}
     >
       <div className="mb-3 flex justify-center w-full">

@@ -417,7 +417,7 @@ const projects = [
 
 export default function PortfolioPage() {
   return (
-    <main className="min-h-screen bg-[#0A0E27] text-white pt-24 pb-20 px-4">
+    <main className="min-h-screen text-white pt-24 pb-20 px-4">
       <div className="max-w-7xl mx-auto">
 
         {/* Header */}
@@ -488,7 +488,7 @@ export default function PortfolioPage() {
 
                     <div className="flex gap-4">
                       {project.contactOnly ? (
-                        <Link href="/en/contact" className="relative font-semibold rounded-xl transition-all duration-300 overflow-hidden cursor-pointer bg-gradient-to-r from-neon-cyan to-neon-purple text-space hover:opacity-90 px-4 py-2 text-sm shadow-[0_0_15px_rgba(0,245,255,0.5)] hover:shadow-[0_0_25px_rgba(0,245,255,0.7)] inline-flex items-center gap-2">
+                        <Link href="/en/contact" className="relative font-semibold rounded-xl transition-all duration-300 overflow-hidden cursor-pointer bg-gradient-to-r from-neon-cyan to-neon-purple text-space hover:opacity-90 px-4 py-2 text-sm shadow-[0_0_15px_rgba(34,211,238,0.5)] hover:shadow-[0_0_25px_rgba(34,211,238,0.7)] inline-flex items-center gap-2">
                           <Mail className="w-4 h-4" />
                           <span>Reach Out to Learn More</span>
                         </Link>
@@ -512,7 +512,7 @@ export default function PortfolioPage() {
 
                   {/* Right: Visual Display */}
                   <div className={`rounded-xl bg-gradient-to-br ${project.color} p-2 flex items-center justify-center min-h-[250px]`}>
-                    <div className="w-full h-full bg-[#0A0E27] rounded-lg overflow-hidden relative" style={{minHeight: '220px'}}>
+                    <div className="w-full h-full bg-[#0B0E24] rounded-lg overflow-hidden relative" style={{minHeight: '220px'}}>
                       
                       {/* Iframe Preview (for live sites) */}
                       {project.iframeUrl ? (

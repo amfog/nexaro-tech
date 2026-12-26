@@ -6,6 +6,7 @@ import { Orbitron, Rajdhani, Inter, Tajawal } from "next/font/google";
 import { routing } from "@/lib/i18n/routing";
 import Navbar from "@/components/layout/navbar";
 import Footer from "@/components/layout/footer";
+import NightBg from "@/components/ui/night-bg";
 import "../globals.css";
 
 const orbitron = Orbitron({ subsets: ["latin"], variable: "--font-orbitron" });
@@ -36,9 +37,10 @@ export default async function RootLayout({ children, params }: { children: React
     <html lang={locale} dir={direction} className={`${orbitron.variable} ${rajdhani.variable} ${inter.variable} ${tajawal.variable}`}>
       <body className="bg-space text-white min-h-screen flex flex-col">
         <NextIntlClientProvider messages={messages}>
+          <NightBg />
           <Navbar />
-          <div className="flex-grow pt-20">{children}</div>
-          <Footer />
+          <div className="relative z-10 flex-grow pt-20">{children}</div>
+          <div className="relative z-10"><Footer /></div>
         </NextIntlClientProvider>
       </body>
     </html>

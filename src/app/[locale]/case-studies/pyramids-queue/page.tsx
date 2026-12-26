@@ -79,7 +79,7 @@ const circuits = ["Türkiye", "Spain", "Italy", "France", "DACH", "CIS", "MENA"]
 
 export default function PyramidsQueueCaseStudy() {
   return (
-    <main className="min-h-screen bg-[#0A0E27] text-white pt-24 pb-24 px-4">
+    <main className="min-h-screen text-white pt-24 pb-24 px-4">
       <div className="max-w-5xl mx-auto">
 
         {/* Header */}
@@ -161,7 +161,7 @@ export default function PyramidsQueueCaseStudy() {
             {systems.map((s) => (
               <div
                 key={s.name}
-                className="bg-[#0d122d] border border-[rgba(255,255,255,0.06)] rounded-xl overflow-hidden"
+                className="bg-panel border border-[rgba(255,255,255,0.06)] rounded-xl overflow-hidden"
               >
                 <div className={`h-1 bg-gradient-to-r ${s.bar}`} />
                 <div className="p-6">
@@ -303,7 +303,7 @@ export default function PyramidsQueueCaseStudy() {
             {proof.map((p) => (
               <div
                 key={p.label}
-                className="bg-[#0d122d] border border-[rgba(255,255,255,0.06)] rounded-xl p-6"
+                className="bg-panel border border-[rgba(255,255,255,0.06)] rounded-xl p-6"
               >
                 <div className={`font-orbitron text-3xl md:text-4xl font-bold ${p.accent}`}>
                   {p.value}
