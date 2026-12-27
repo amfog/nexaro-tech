@@ -229,7 +229,7 @@ const projects = [
   },
   {
     id: 8,
-    title: "Nexaro.tech Website",
+    title: "Nexaro Tech website",
     category: "Website",
     tags: ["Company", "Portfolio", "Cyberpunk"],
     description: "Our own company website - Futuristic cyberpunk-inspired design showcasing Nexaro's services and products.",

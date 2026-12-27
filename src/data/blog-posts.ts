@@ -155,7 +155,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "why-nextjs-for-nexaro-tech",
-    title: "Why we chose Next.js for Nexaro.tech",
+    title: "Why we chose Next.js for Nexaro Tech",
     date: "February 2026",
     excerpt: "Technical decisions behind our own company website.",
     tags: ["Next.js", "Web Dev", "Design"],

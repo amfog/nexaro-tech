@@ -33,7 +33,7 @@ export default function Navbar() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/nexaro-logo.svg" alt="Nexaro" className="h-7 w-7" />
             <span className="text-sm font-bold tracking-wider text-white transition-colors group-hover:text-cyan-400">
-              NEXARO<span className="text-cyan-400">.TECH</span>
+              NEXARO<span className="text-cyan-400"> TECH</span>
             </span>
           </Link>
 

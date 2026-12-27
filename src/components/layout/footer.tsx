@@ -16,7 +16,7 @@ export default function Footer() {
               <div className="flex items-center gap-2">
                 <img src="/nexaro-logo.svg" alt="Nexaro" className="w-8 h-8" />
                 <span className="font-orbitron font-bold text-lg tracking-wider text-white">
-                  NEXARO<span className="text-cyan-400">.TECH</span>
+                  NEXARO<span className="text-cyan-400"> TECH</span>
                 </span>
               </div>
             </Link>
@@ -59,7 +59,7 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-[rgba(255,255,255,0.05)] pt-8 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} Nexaro.tech. All rights reserved.
+          © {new Date().getFullYear()} Nexaro Tech. All rights reserved.
           <span className="mx-2" aria-hidden="true">·</span>
           <Link href={`/${locale}/legal`} className="hover:text-cyan-400 transition-colors">
             {t("legal")}
