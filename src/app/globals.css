@@ -1,8 +1,9 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0B0E24;
-  --foreground: #FFFFFF;
+  --background: #FBFAF6;
+  --foreground: #1F1B14;
+  color-scheme: light;
 }
 
 body {
@@ -14,7 +15,7 @@ body {
 /* Custom Scrollbar */
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
-::-webkit-scrollbar-thumb { background: rgba(34, 211, 238, 0.3); border-radius: 4px; }
+::-webkit-scrollbar-thumb { background: rgba(176,133,30,0.3); border-radius: 4px; }
 
 /*
  * 14 Nov 2026: tokens for the rebuilt Home and Services pages, in the ORIGINAL colours (navy,
@@ -23,21 +24,52 @@ body {
  * makes the original design work as intended. Fonts are left as they were.
  */
 @theme {
-  --color-space: #0B0E24;
-  --color-space-light: #13183F;
-  --color-space-dark: #050714;
-  --color-neon-cyan: #22D3EE;
-  --color-neon-purple: #B93DF0;
-  --color-panel: rgba(16, 20, 54, 0.88);   /* 26 Dec 2026: the night look, the network is just visible behind a card */
-  --color-panel-2: #161b3d;
-  --color-line: rgba(255, 255, 255, 0.08);
-  --color-line-2: rgba(255, 255, 255, 0.16);
-  --color-ink: #FFFFFF;
-  --color-mute: #c6cde4;
-  --color-dim: #9aa3c7;
-  --color-brand: #5fe3f7;
-  --color-brand-2: #b93df0;
-  --color-gold: #FFD700;
+/*
+   * 28 Dec 2026, owner: "make the nexaro website in white and gold". White paper, dark brown text, one gold.
+   * The names below stay as they were in the pages, only their colours changed. So in this site:
+   * white = the dark ink (text-white is dark text, bg-white/5 is a light tint), space = the paper,
+   * neon-cyan and neon-purple = the gold of a button, cyan-400 = gold that can be read as text.
+   */
+  --color-space: #FBFAF6;
+  --color-space-light: #F7F3E9;
+  --color-space-dark: #F5ECD4;
+  --color-white: #1F1B14;
+  --color-black: #1F1B14;
+  --color-gray-200: #2E281E;
+  --color-gray-300: #4A4337;
+  --color-gray-400: #5F5646;
+  --color-gray-500: #6F6552;
+  --color-gray-600: #6F6552;
+  --color-neon-cyan: #EACB7A;
+  --color-neon-purple: #CC9C35;
+  --color-cyan-300: #7A5709;
+  --color-cyan-400: #8A6412;
+  --color-cyan-500: #D3A53F;
+  --color-cyan-600: #B0851E;
+  --color-purple-300: #7A5709;
+  --color-purple-400: #7D4E12;
+  --color-purple-500: #B0851E;
+  --color-purple-600: #9A7016;
+  --color-blue-500: #D3A53F;
+  --color-blue-600: #B0851E;
+  --color-pink-400: #A03D5C;
+  --color-pink-500: #D3A53F;
+  --color-yellow-400: #8A6412;
+  --color-yellow-500: #CC9C35;
+  --color-orange-400: #A8480F;
+  --color-emerald-300: #0B6B4F;
+  --color-emerald-400: #0B6B4F;
+  --color-red-300: #B42318;
+  --color-panel: rgba(255, 255, 255, 0.92);
+  --color-panel-2: #F7F3E9;
+  --color-line: #EBE4D3;
+  --color-line-2: #D9CFB8;
+  --color-ink: #1F1B14;
+  --color-mute: #574F41;
+  --color-dim: #6F6552;
+  --color-brand: #8A6412;
+  --color-brand-2: #B0851E;
+  --color-gold: #8A6412;
 
   --animate-aurora: aurora 18s ease-in-out infinite alternate;
   @keyframes aurora {
@@ -55,13 +87,8 @@ body {
   color: var(--color-brand);
 }
 
-.hero-grid {
-  background-image:
-    linear-gradient(rgba(34, 211, 238, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
-  background-size: 50px 50px;
-  mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 40%, transparent 100%);
-}
+/* No grid behind a product (rule of 24 Dec): the class stays, it draws nothing. */
+.hero-grid { background: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .animate-aurora { animation: none; }
@@ -80,12 +107,12 @@ body {
 }
 .nx-spot::before {
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(34, 211, 238, 0.13), rgba(185, 61, 240, 0.06) 40%, transparent 65%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(176,133,30,0.13), rgba(204,156,53,0.06) 40%, transparent 65%);
 }
 .nx-spot:hover::before { opacity: 1; }
 .nx-glow-under { position: relative; }
 .nx-glow-under::after {
   content: ""; position: absolute; left: 10%; right: 10%; bottom: -40px; height: 120px; z-index: -1;
-  background: radial-gradient(closest-side, rgba(34, 211, 238, 0.35), rgba(185, 61, 240, 0.2), transparent); filter: blur(30px);
+  background: radial-gradient(closest-side, rgba(176,133,30,0.35), rgba(204,156,53,0.2), transparent); filter: blur(30px);
 }
 @media (prefers-reduced-motion: reduce) { .nx-streak { animation: none; } }

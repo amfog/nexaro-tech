@@ -20,9 +20,9 @@ export default function NeonButton({
   const baseStyles = "relative font-semibold rounded-xl transition-all duration-300 overflow-hidden cursor-pointer";
   
   const variants = {
-    primary: "bg-gradient-to-r from-neon-cyan to-neon-purple text-space hover:opacity-90",
-    secondary: "bg-white/10 text-white hover:bg-white/20 border border-white/20",
-    outline: "border-2 border-neon-cyan text-neon-cyan hover:bg-neon-cyan/10",
+    primary: "bg-gradient-to-r from-neon-cyan to-neon-purple text-black hover:opacity-90",
+    secondary: "bg-[#FFFFFF] text-white hover:bg-[#F7F3E9] border border-[#D9CFB8]",
+    outline: "border-2 border-neon-cyan text-cyan-400 hover:bg-neon-cyan/10",
   };
 
   const sizes = {
@@ -31,7 +31,7 @@ export default function NeonButton({
     lg: "px-8 py-4 text-lg",
   };
 
-  const glowEffect = glow && variant === "primary" ? "shadow-[0_0_15px_rgba(34,211,238,0.5)] hover:shadow-[0_0_25px_rgba(34,211,238,0.7)]" : "";
+  const glowEffect = glow && variant === "primary" ? "shadow-[0_0_15px_rgba(176,133,30,0.5)] hover:shadow-[0_0_25px_rgba(176,133,30,0.7)]" : "";
 
   const Content = (
     <motion.button

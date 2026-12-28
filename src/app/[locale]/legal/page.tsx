@@ -201,7 +201,7 @@ function H3({ children, flag, pending }: { children: ReactNode; flag?: boolean; 
   return (
     <h3
       className="pt-4 text-xs font-semibold uppercase tracking-wider"
-      style={{ color: flag ? "#FF8C6A" : "#22D3EE" }}
+      style={{ color: flag ? "#A8480F" : "#8A6412" }}
     >
       {children}
       {flag && <span className="ms-2 normal-case tracking-normal">{pending}</span>}

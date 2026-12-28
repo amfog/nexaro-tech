@@ -54,7 +54,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         <div className="mt-14 rounded-2xl border border-cyan-500/20 bg-gradient-to-br from-cyan-500/[0.07] to-purple-500/[0.06] p-6 md:p-8">
           <p className="text-lg font-semibold">Running on Excel and WhatsApp?</p>
           <p className="text-gray-300 mt-2">Tell us how your team works today. We reply with the questions that matter and, after a short call, a written scope and price.</p>
-          <Link href="/en/contact" className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-cyan-400 text-black font-semibold hover:bg-cyan-300 transition-colors">
+          <Link href="/en/contact" className="mt-5 inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-neon-cyan text-black font-semibold hover:bg-neon-purple transition-colors">
             Book a discovery call <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

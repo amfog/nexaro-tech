@@ -9,9 +9,9 @@ export default function GlassCard({ children, className, ...props }: any) {
       whileHover={{ y: -5 }}
       className={cn(
         "relative overflow-hidden rounded-2xl p-6 transition-all duration-300",
-        "bg-[rgba(255,255,255,0.02)]", 
-        "border border-[rgba(255,255,255,0.05)]",
-        "hover:bg-[rgba(255,255,255,0.05)] hover:border-[rgba(34,211,238,0.2)] hover:shadow-[0_0_20px_rgba(34,211,238,0.1)]",
+        "bg-[rgba(95,68,8,0.02)]", 
+        "border border-[rgba(95,68,8,0.09)]",
+        "hover:bg-[rgba(95,68,8,0.05)] hover:border-[rgba(176,133,30,0.2)] hover:shadow-[0_0_20px_rgba(176,133,30,0.1)]",
         className
       )}
       {...props}

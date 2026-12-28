@@ -6,7 +6,7 @@ export default function Footer() {
   const t = useTranslations("footer");
 
   return (
-    <footer className="border-t border-[rgba(255,255,255,0.05)] py-12 bg-[#070920]/85">
+    <footer className="border-t border-[rgba(95,68,8,0.09)] py-12 bg-[#F7F3E9]/90">
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           
@@ -14,7 +14,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-block mb-4">
               <div className="flex items-center gap-2">
-                <img src="/nexaro-logo.svg" alt="Nexaro" className="w-8 h-8" />
+                <img src="/nexaro-logo-gold.svg" alt="Nexaro" className="w-8 h-8" />
                 <span className="font-orbitron font-bold text-lg tracking-wider text-white">
                   NEXARO<span className="text-cyan-400"> TECH</span>
                 </span>
@@ -58,7 +58,7 @@ export default function Footer() {
           </div>
         </div>
         
-        <div className="border-t border-[rgba(255,255,255,0.05)] pt-8 text-center text-sm text-gray-500">
+        <div className="border-t border-[rgba(95,68,8,0.09)] pt-8 text-center text-sm text-gray-500">
           © {new Date().getFullYear()} Nexaro Tech. All rights reserved.
           <span className="mx-2" aria-hidden="true">·</span>
           <Link href={`/${locale}/legal`} className="hover:text-cyan-400 transition-colors">

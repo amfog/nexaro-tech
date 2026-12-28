@@ -16,7 +16,7 @@ export default function TechMarquee() {
         transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
       >
         {[...technologies, ...technologies].map((tech, i) => (
-          <span key={i} className="text-xl md:text-2xl font-orbitron text-text-muted/50 hover:text-neon-cyan transition-colors cursor-default">
+          <span key={i} className="text-xl md:text-2xl font-orbitron text-text-muted/50 hover:text-cyan-400 transition-colors cursor-default">
             {tech}
           </span>
         ))}

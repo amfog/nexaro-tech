@@ -99,8 +99,8 @@ export default function PlayerPlatformCaseStudy() {
             ))}
           </div>
           <div className="mt-8 rounded-2xl bg-gradient-to-br from-orange-500/20 to-purple-500/10 p-1.5">
-            <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#0B0E24] aspect-[16/9]">
-              <span className="absolute left-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-emerald-300">
+            <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#F7F3E9] aspect-[16/9]">
+              <span className="absolute left-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-[#FFFFFF]/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-emerald-300">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" /> Live
               </span>
               <iframe

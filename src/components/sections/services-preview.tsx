@@ -27,7 +27,7 @@ export default function ServicesPreview({ locale, t }: ServicesPreviewProps) {
               <motion.div key={key} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: i * 0.1 }}>
                 <GlassCard glowColor={i % 2 === 0 ? "cyan" : "purple"} className="h-full flex flex-col">
                   <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-neon-cyan/20 to-neon-purple/20 flex items-center justify-center mb-4 neon-border">
-                    <Icon className="w-6 h-6 text-neon-cyan" />
+                    <Icon className="w-6 h-6 text-cyan-400" />
                   </div>
                   <h3 className="font-rajdhani text-xl font-semibold mb-2">{t(`services.items.${key}.title`)}</h3>
                   <p className="text-text-muted text-sm flex-grow mb-4">{t(`services.items.${key}.desc`)}</p>

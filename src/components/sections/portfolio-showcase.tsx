@@ -37,7 +37,7 @@ export default function PortfolioShowcase({ locale, t }: PortfolioShowcaseProps)
                 </div>
                 <div className="flex items-center justify-between mb-2">
                   <h3 className="font-rajdhani text-lg font-semibold">{project.title}</h3>
-                  <span className="text-xs px-2 py-1 rounded-full bg-neon-cyan/10 text-neon-cyan">{project.category}</span>
+                  <span className="text-xs px-2 py-1 rounded-full bg-neon-cyan/10 text-cyan-400">{project.category}</span>
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {project.tech.map((tech) => (

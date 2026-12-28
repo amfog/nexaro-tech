@@ -103,7 +103,7 @@ export default function PyramidsQueueCaseStudy() {
               (t) => (
                 <span
                   key={t}
-                  className="px-3 py-1 rounded-full text-xs bg-[rgba(255,255,255,0.05)] border border-[rgba(255,255,255,0.1)] text-gray-300"
+                  className="px-3 py-1 rounded-full text-xs bg-[rgba(95,68,8,0.05)] border border-[rgba(95,68,8,0.18)] text-gray-300"
                 >
                   {t}
                 </span>
@@ -161,7 +161,7 @@ export default function PyramidsQueueCaseStudy() {
             {systems.map((s) => (
               <div
                 key={s.name}
-                className="bg-panel border border-[rgba(255,255,255,0.06)] rounded-xl overflow-hidden"
+                className="bg-panel border border-[rgba(95,68,8,0.108)] rounded-xl overflow-hidden"
               >
                 <div className={`h-1 bg-gradient-to-r ${s.bar}`} />
                 <div className="p-6">
@@ -177,7 +177,7 @@ export default function PyramidsQueueCaseStudy() {
               <img
                 src="/screenshots/app-1.png"
                 alt="Nexaro Teams OS operations dashboard"
-                className="w-full rounded-xl border border-[rgba(255,255,255,0.08)]"
+                className="w-full rounded-xl border border-[rgba(95,68,8,0.144)]"
               />
             </div>
             <figcaption className="text-xs text-gray-500 mt-3 text-center">
@@ -195,10 +195,10 @@ export default function PyramidsQueueCaseStudy() {
           <ol className="space-y-4">
             {steps.map((body, i) => (
               <li key={i} className="flex gap-4 items-start">
-                <span className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-r from-neon-cyan to-neon-purple text-space font-orbitron font-bold flex items-center justify-center">
+                <span className="flex-shrink-0 w-10 h-10 rounded-full bg-gradient-to-r from-neon-cyan to-neon-purple text-black font-orbitron font-bold flex items-center justify-center">
                   {i + 1}
                 </span>
-                <div className="flex-1 bg-[rgba(255,255,255,0.02)] border border-[rgba(255,255,255,0.06)] rounded-xl px-5 py-4 text-gray-300 leading-relaxed">
+                <div className="flex-1 bg-[rgba(95,68,8,0.02)] border border-[rgba(95,68,8,0.108)] rounded-xl px-5 py-4 text-gray-300 leading-relaxed">
                   {body}
                 </div>
               </li>
@@ -213,7 +213,7 @@ export default function PyramidsQueueCaseStudy() {
               <img
                 src="/screenshots/app-3.png"
                 alt="Nexaro Teams OS player records screen"
-                className="w-full rounded-xl border border-[rgba(255,255,255,0.08)]"
+                className="w-full rounded-xl border border-[rgba(95,68,8,0.144)]"
               />
             </div>
             <figcaption className="text-xs text-gray-500 mt-3 text-center">
@@ -277,7 +277,7 @@ export default function PyramidsQueueCaseStudy() {
               Seven circuits run on one deployment: Türkiye, Spain, Italy, France, DACH, CIS and MENA.
               Each sees only its own data, and that is enforced by row level security in the database
               rather than by a filter in application code, so a missing{" "}
-              <code className="px-1.5 py-0.5 rounded bg-[rgba(255,255,255,0.08)] text-cyan-300 text-[0.85em]">
+              <code className="px-1.5 py-0.5 rounded bg-[rgba(95,68,8,0.08)] text-cyan-300 text-[0.85em]">
                 where
               </code>{" "}
               clause in a future feature cannot leak another circuit’s data.
@@ -303,7 +303,7 @@ export default function PyramidsQueueCaseStudy() {
             {proof.map((p) => (
               <div
                 key={p.label}
-                className="bg-panel border border-[rgba(255,255,255,0.06)] rounded-xl p-6"
+                className="bg-panel border border-[rgba(95,68,8,0.108)] rounded-xl p-6"
               >
                 <div className={`font-orbitron text-3xl md:text-4xl font-bold ${p.accent}`}>
                   {p.value}
@@ -321,7 +321,7 @@ export default function PyramidsQueueCaseStudy() {
               <img
                 src="/screenshots/app-2.png"
                 alt="Nexaro Teams OS media reporting screen"
-                className="w-full rounded-xl border border-[rgba(255,255,255,0.08)]"
+                className="w-full rounded-xl border border-[rgba(95,68,8,0.144)]"
               />
             </div>
             <figcaption className="text-xs text-gray-500 mt-3 text-center">
@@ -349,7 +349,7 @@ export default function PyramidsQueueCaseStudy() {
         {/* CTA */}
         <motion.section
           {...reveal}
-          className="mt-24 text-center border-t border-[rgba(255,255,255,0.08)] pt-16"
+          className="mt-24 text-center border-t border-[rgba(95,68,8,0.144)] pt-16"
         >
           <h2 className="font-orbitron text-2xl md:text-3xl font-bold mb-4">See the live artefact</h2>
           <p className="text-gray-300 mb-8 max-w-xl mx-auto">

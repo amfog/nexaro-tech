@@ -26,12 +26,12 @@ export default function Navbar() {
         initial={{ y: -20, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5 }}
-        className="mx-auto max-w-5xl rounded-2xl border border-white/10 bg-[#0B0E24]/70 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_10px_40px_-10px_rgba(0,0,0,0.6)] backdrop-blur-xl"
+        className="mx-auto max-w-5xl rounded-2xl border border-white/10 bg-[#FFFFFF]/85 shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_10px_40px_-10px_rgba(95,68,8,0.28)] backdrop-blur-xl"
       >
         <div className="flex h-14 items-center justify-between px-4">
           <Link href="/en" className="flex items-center gap-2 group">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/nexaro-logo.svg" alt="Nexaro" className="h-7 w-7" />
+            <img src="/nexaro-logo-gold.svg" alt="Nexaro" className="h-7 w-7" />
             <span className="text-sm font-bold tracking-wider text-white transition-colors group-hover:text-cyan-400">
               NEXARO<span className="text-cyan-400"> TECH</span>
             </span>
@@ -52,7 +52,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <Link
               href="/en/contact"
-              className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#B93DF0] px-4 py-2 text-sm font-semibold text-[#0B0E24] shadow-[0_0_20px_rgba(34,211,238,0.35)] transition-opacity hover:opacity-90"
+              className="inline-flex items-center rounded-xl bg-gradient-to-r from-[#EACB7A] to-[#CC9C35] px-4 py-2 text-sm font-semibold text-[#1F1B14] shadow-[0_0_20px_rgba(176,133,30,0.35)] transition-opacity hover:opacity-90"
             >
               Get in touch
             </Link>
@@ -85,7 +85,7 @@ export default function Navbar() {
                 <Link
                   href="/en/contact"
                   onClick={() => setIsOpen(false)}
-                  className="mt-2 block rounded-xl bg-gradient-to-r from-[#22D3EE] to-[#B93DF0] py-3 text-center font-semibold text-[#0B0E24]"
+                  className="mt-2 block rounded-xl bg-gradient-to-r from-[#EACB7A] to-[#CC9C35] py-3 text-center font-semibold text-[#1F1B14]"
                 >
                   Get in touch
                 </Link>

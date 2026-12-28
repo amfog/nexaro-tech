@@ -350,7 +350,7 @@ export default function PyramidsCup8CaseStudy() {
         {/* Live */}
         <Section icon={Radio} title="The public record, live" kicker="pyramidsqueue.com">
           <div className="rounded-2xl bg-gradient-to-br from-yellow-500/20 to-cyan-500/10 p-1.5">
-            <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#0B0E24] aspect-[16/9]">
+            <div className="relative overflow-hidden rounded-xl border border-white/10 bg-[#F7F3E9] aspect-[16/9]">
               <iframe
                 src="https://pyramidsqueue.com/season"
                 title="pyramidsqueue.com season page, live"

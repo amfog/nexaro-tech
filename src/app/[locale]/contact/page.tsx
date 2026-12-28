@@ -16,7 +16,7 @@ const TYPES = [
   "Something else",
 ];
 const field =
-  "w-full bg-[rgba(255,255,255,0.03)] border border-[rgba(255,255,255,0.1)] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors";
+  "w-full bg-[rgba(95,68,8,0.03)] border border-[rgba(95,68,8,0.18)] rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors";
 
 export default function ContactPage() {
   const [name, setName] = useState("");
@@ -56,7 +56,7 @@ export default function ContactPage() {
 
         <div className="grid md:grid-cols-2 gap-12">
           <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2 }} className="space-y-8">
-            <div className="bg-panel p-8 rounded-2xl border border-[rgba(255,255,255,0.05)]">
+            <div className="bg-panel p-8 rounded-2xl border border-[rgba(95,68,8,0.09)]">
               <h2 className="font-orbitron text-2xl font-bold mb-6 text-white">Contact Info</h2>
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
@@ -87,7 +87,7 @@ export default function ContactPage() {
               </div>
             </div>
 
-            <div className="bg-panel p-8 rounded-2xl border border-[rgba(255,255,255,0.05)]">
+            <div className="bg-panel p-8 rounded-2xl border border-[rgba(95,68,8,0.09)]">
               <h2 className="font-orbitron text-lg font-bold mb-4 text-white">Helpful to mention</h2>
               <ul className="space-y-2 text-sm text-gray-400 list-disc ps-5">
                 <li>How many people will use the system, and in which departments</li>
@@ -99,7 +99,7 @@ export default function ContactPage() {
           </motion.div>
 
           <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.4 }}>
-            <form onSubmit={send} className="bg-panel p-8 rounded-2xl border border-[rgba(255,255,255,0.05)] space-y-6">
+            <form onSubmit={send} className="bg-panel p-8 rounded-2xl border border-[rgba(95,68,8,0.09)] space-y-6">
               <h2 className="font-orbitron text-2xl font-bold mb-4 text-white">Send a Message</h2>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
@@ -127,7 +127,7 @@ export default function ContactPage() {
                 <label htmlFor="c-msg" className="text-sm text-gray-400">Message</label>
                 <textarea id="c-msg" required rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className={field} placeholder="Tell us about your team and your project" />
               </div>
-              <button type="submit" className="w-full bg-cyan-400 text-black font-bold py-4 rounded-lg hover:bg-cyan-300 transition-colors flex items-center justify-center gap-2">
+              <button type="submit" className="w-full bg-neon-cyan text-black font-bold py-4 rounded-lg hover:bg-neon-purple transition-colors flex items-center justify-center gap-2">
                 Send Message <Send className="w-5 h-5" />
               </button>
               <p className="text-xs text-gray-500" aria-live="polite">

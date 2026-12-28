@@ -92,7 +92,7 @@ function ErpSpotlight() {
               onClick={() => setTab(t)}
               className={`relative rounded-full px-4 py-1.5 text-sm transition-colors ${tab.key === t.key ? "text-black" : "text-mute hover:text-ink"}`}
             >
-              {tab.key === t.key && <motion.span layoutId="erp-tab" className="absolute inset-0 rounded-full bg-white" transition={{ type: "spring", bounce: 0.15, duration: 0.5 }} />}
+              {tab.key === t.key && <motion.span layoutId="erp-tab" className="absolute inset-0 rounded-full bg-neon-cyan" transition={{ type: "spring", bounce: 0.15, duration: 0.5 }} />}
               <span className="relative">{t.label}</span>
             </button>
           ))}
@@ -139,7 +139,7 @@ export default function HomePage() {
             </span>
           </Reveal>
           <Reveal delay={0.08}>
-            <h1 className="mt-7 text-5xl font-semibold leading-[1.02] tracking-[-0.035em] text-ink [text-shadow:0_4px_40px_rgba(10,14,39,0.9)] md:text-7xl">
+            <h1 className="mt-7 text-5xl font-semibold leading-[1.02] tracking-[-0.035em] text-ink [text-shadow:0_4px_40px_rgba(251,250,246,0.9)] md:text-7xl">
               Systems your business
               <br />
               <span className="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">runs on</span>

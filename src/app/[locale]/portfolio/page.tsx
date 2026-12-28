@@ -231,13 +231,13 @@ const projects = [
     id: 8,
     title: "Nexaro Tech website",
     category: "Website",
-    tags: ["Company", "Portfolio", "Cyberpunk"],
-    description: "Our own company website - Futuristic cyberpunk-inspired design showcasing Nexaro's services and products.",
+    tags: ["Company", "Portfolio", "Website"],
+    description: "Our own company website - a plain white and gold design that shows Nexaro's services and products.",
     features: [
       "Next.js 16 + TypeScript",
       "Framer Motion animations",
       "Bilingual (EN/AR with RTL)",
-      "Glassmorphism UI",
+      "White and gold design",
       "Responsive design"
     ],
     tech: ["Next.js", "Tailwind CSS", "Framer Motion", "next-intl"],
@@ -250,7 +250,7 @@ const projects = [
       "/images/nexaro-website-services.webp",
       "/images/nexaro-website-portfolio.webp"
     ],
-    color: "from-purple-500 to-pink-600",
+    color: "from-neon-cyan to-neon-purple",
     contactOnly: true,
   },
   {
@@ -480,7 +480,7 @@ export default function PortfolioPage() {
 
                     <div className="flex flex-wrap gap-2 mb-6">
                       {project.tech.map(tech => (
-                        <span key={tech} className="px-3 py-1 rounded-md bg-[rgba(255,255,255,0.05)] text-xs text-gray-300 border border-[rgba(255,255,255,0.1)]">
+                        <span key={tech} className="px-3 py-1 rounded-md bg-[rgba(95,68,8,0.05)] text-xs text-gray-300 border border-[rgba(95,68,8,0.18)]">
                           {tech}
                         </span>
                       ))}
@@ -488,7 +488,7 @@ export default function PortfolioPage() {
 
                     <div className="flex gap-4">
                       {project.contactOnly ? (
-                        <Link href="/en/contact" className="relative font-semibold rounded-xl transition-all duration-300 overflow-hidden cursor-pointer bg-gradient-to-r from-neon-cyan to-neon-purple text-space hover:opacity-90 px-4 py-2 text-sm shadow-[0_0_15px_rgba(34,211,238,0.5)] hover:shadow-[0_0_25px_rgba(34,211,238,0.7)] inline-flex items-center gap-2">
+                        <Link href="/en/contact" className="relative font-semibold rounded-xl transition-all duration-300 overflow-hidden cursor-pointer bg-gradient-to-r from-neon-cyan to-neon-purple text-black hover:opacity-90 px-4 py-2 text-sm shadow-[0_0_15px_rgba(176,133,30,0.5)] hover:shadow-[0_0_25px_rgba(176,133,30,0.7)] inline-flex items-center gap-2">
                           <Mail className="w-4 h-4" />
                           <span>Reach Out to Learn More</span>
                         </Link>
@@ -512,7 +512,7 @@ export default function PortfolioPage() {
 
                   {/* Right: Visual Display */}
                   <div className={`rounded-xl bg-gradient-to-br ${project.color} p-2 flex items-center justify-center min-h-[250px]`}>
-                    <div className="w-full h-full bg-[#0B0E24] rounded-lg overflow-hidden relative" style={{minHeight: '220px'}}>
+                    <div className="w-full h-full bg-[#F7F3E9] rounded-lg overflow-hidden relative" style={{minHeight: '220px'}}>
                       
                       {/* Iframe Preview (for live sites) */}
                       {project.iframeUrl ? (

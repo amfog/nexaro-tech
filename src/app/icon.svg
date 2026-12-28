@@ -1,0 +1,20 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="1008" height="1008" rx="220" fill="#FFFFFF" stroke="#E3D3A6" stroke-width="16" />
+  <!-- N strokes -->
+  <g stroke="#B0851E" stroke-width="34" stroke-linecap="round" fill="none">
+    <!-- left vertical -->
+    <line x1="272" y1="271" x2="272" y2="747" />
+    <!-- diagonal -->
+    <line x1="272" y1="271" x2="752" y2="747" />
+    <!-- right vertical -->
+    <line x1="752" y1="271" x2="752" y2="747" />
+  </g>
+
+  <!-- nodes -->
+  <circle cx="272" cy="271" r="52" fill="#B0851E" />
+  <circle cx="752" cy="747" r="52" fill="#B0851E" />
+  <circle cx="752" cy="271" r="52" fill="#E0B550" />
+
+  <!-- bottom-left hollow node -->
+  <circle cx="272" cy="747" r="44" fill="none" stroke="#B0851E" stroke-width="18" />
+</svg>
